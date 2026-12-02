@@ -1,4 +1,4 @@
 # Table of contents
 
 * [Mebba Stream](README.md)
-* [Funcionalidades](funcionalidades.md)
+* [Funcionalidades & Arquitectura](funcionalidades-and-arquitectura.md)
